@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>10</order>
+        <role display_value="x_2311738_group_0.admin" name="x_2311738_group_0.admin">b0b8839f83591310dfb0c265eeaad33c</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-27 05:39:03</sys_created_on>
+        <sys_id>38b8839f83591310dfb0c265eeaad340</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>b0b8839f83591310dfb0c265eeaad33c</sys_name>
+        <sys_package display_value="Group Management" source="x_2311738_group_0">a4b8839f83591310dfb0c265eeaad308</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Group Management">a4b8839f83591310dfb0c265eeaad308</sys_scope>
+        <sys_update_name>sys_embedded_help_role_38b8839f83591310dfb0c265eeaad340</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-27 05:39:03</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>
