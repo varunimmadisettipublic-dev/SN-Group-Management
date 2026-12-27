@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysevent_register">
+    <sysevent_register action="DELETE">
+        <caller_access/>
+        <derived_priority>100</derived_priority>
+        <description/>
+        <event_name>x_2311738_group_0.group_changes.approval.inserted</event_name>
+        <fired_by>business rule</fired_by>
+        <preserve_null_parm1>false</preserve_null_parm1>
+        <priority>100</priority>
+        <queue/>
+        <suffix>group_changes.approval.inserted</suffix>
+        <sys_class_name>sysevent_register</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-27 18:23:48</sys_created_on>
+        <sys_id>4da771ab839d5310dfb0c265eeaad3ac</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2311738_group_0.group_changes.approval.inserted</sys_name>
+        <sys_package display_value="Group Management" source="x_2311738_group_0">a4b8839f83591310dfb0c265eeaad308</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Group Management">a4b8839f83591310dfb0c265eeaad308</sys_scope>
+        <sys_update_name>sysevent_register_4da771ab839d5310dfb0c265eeaad3ac</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-27 18:23:48</sys_updated_on>
+        <table>sysapproval_approver</table>
+    </sysevent_register>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Group Management">a4b8839f83591310dfb0c265eeaad308</application>
+        <file_path/>
+        <instance_id>39f3ec80ebe45b5456eafddacad0cdb1</instance_id>
+        <instance_name>dev479433</instance_name>
+        <merge_base/>
+        <name>sysevent_register_4da771ab839d5310dfb0c265eeaad3ac</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sysevent_register"><sysevent_register action="INSERT_OR_UPDATE"><caller_access/><derived_priority>100</derived_priority><description/><event_name>x_2311738_group_0.group_changes.approval.inserted</event_name><fired_by>business rule</fired_by><preserve_null_parm1>false</preserve_null_parm1><priority>100</priority><queue/><suffix>group_changes.approval.inserted</suffix><sys_class_name>sysevent_register</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-27 18:23:48</sys_created_on><sys_id>4da771ab839d5310dfb0c265eeaad3ac</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_2311738_group_0.group_changes.approval.inserted</sys_name><sys_package display_value="Group Management" source="x_2311738_group_0">a4b8839f83591310dfb0c265eeaad308</sys_package><sys_policy/><sys_scope display_value="Group Management">a4b8839f83591310dfb0c265eeaad308</sys_scope><sys_update_name>sysevent_register_4da771ab839d5310dfb0c265eeaad3ac</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-27 18:23:48</sys_updated_on><table>sysapproval_approver</table></sysevent_register></record_update>]]></payload>
+        <payload_hash>1433101241</payload_hash>
+        <record_name>x_2311738_group_0.group_changes.approval.inserted</record_name>
+        <reverted_from/>
+        <source>6cab89ab83595310dfb0c265eeaad3e8</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-27 18:23:48</sys_created_on>
+        <sys_id>47b7b9eb839d5310dfb0c265eeaad3af</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2b8be99530000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-27 18:23:48</sys_updated_on>
+        <type>Event Registration</type>
+        <update_guid>07b7b9eb6f9d53105c78684fc7a170ae</update_guid>
+        <update_guid_history>07b7b9eb6f9d53105c78684fc7a170ae:1433101241</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-27 18:43:05</sys_created_on>
+        <sys_db_object display_value="" name="sysevent_register">sysevent_register</sys_db_object>
+        <sys_id>126e07104ce544d288578e68ec950091</sys_id>
+        <sys_metadata>4da771ab839d5310dfb0c265eeaad3ac</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2311738_group_0.group_changes.approval.inserted</sys_name>
+        <sys_package display_value="Group Management" source="x_2311738_group_0">a4b8839f83591310dfb0c265eeaad308</sys_package>
+        <sys_parent display_value="Sysapproval Approver">acc8cf1690541310493a380252eb0edf</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Group Management">a4b8839f83591310dfb0c265eeaad308</sys_scope>
+        <sys_scope_delete display_value="">410baeca97ec49a381aef5795c579141</sys_scope_delete>
+        <sys_update_name>sysevent_register_4da771ab839d5310dfb0c265eeaad3ac</sys_update_name>
+        <sys_update_version display_value="sysevent_register_4da771ab839d5310dfb0c265eeaad3ac">47b7b9eb839d5310dfb0c265eeaad3af</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-27 18:43:05</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

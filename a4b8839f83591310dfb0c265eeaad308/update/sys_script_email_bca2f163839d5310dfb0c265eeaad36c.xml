@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_email">
+    <sys_script_email action="INSERT_OR_UPDATE">
+        <name>group_changes_approval_body</name>
+        <new_lines_to_html>false</new_lines_to_html>
+        <script><![CDATA[(function runMailScript(current, template, email, email_action, event) {
+
+    // Retrieve the Group Changes record
+    var request = new GlideRecord('x_2311738_group_0_group_changes');
+
+    if (!request.get(current.document_id)) {
+        template.print('<p>Unable to retrieve Group Changes request.</p>');
+        return;
+    }
+
+    // Retrieve request details
+    var changes = request.getValue('changes_made') || 'No changes available';
+
+    // Build approval record URL
+    var approvalUrl = gs.getProperty('glide.servlet.uri') +
+        'sysapproval_approver.do?sys_id=' + current.getUniqueValue();
+
+    template.print('<div style="font-family:Arial,sans-serif;">');
+
+    template.print('<h2>Group Management Approval Request</h2>');
+
+    template.print('<p>Hello,</p>');
+
+    template.print('<p>A group management request requires your approval. Please review the proposed changes below.</p>');
+
+    template.print('<h3>Requested Changes</h3>');
+
+    template.print('<div style="background:#f4f4f4;padding:15px;border-radius:6px;white-space:pre-wrap;">');
+    template.print(GlideStringUtil.escapeHTML(changes));
+    template.print('</div>');
+
+    template.print('<p>Please review the request and take action:</p>');
+
+    // Review and Approve button
+    template.print(
+        '<a href="' + approvalUrl +
+        '" style="display:inline-block;background:#218838;color:#ffffff;padding:12px 20px;text-decoration:none;border-radius:5px;margin-right:10px;">Review &amp; Approve</a>'
+    );
+
+    // Review and Reject button
+    template.print(
+        '<a href="' + approvalUrl +
+        '" style="display:inline-block;background:#c82333;color:#ffffff;padding:12px 20px;text-decoration:none;border-radius:5px;">Review &amp; Reject</a>'
+    );
+
+    template.print('<p>Thank you.</p>');
+    template.print('</div>');
+
+})(current, template, email, email_action, event);
+]]></script>
+        <sys_class_name>sys_script_email</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-27 18:02:57</sys_created_on>
+        <sys_id>bca2f163839d5310dfb0c265eeaad36c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>group_changes_approval_body</sys_name>
+        <sys_package display_value="Group Management" source="x_2311738_group_0">a4b8839f83591310dfb0c265eeaad308</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Group Management">a4b8839f83591310dfb0c265eeaad308</sys_scope>
+        <sys_update_name>sys_script_email_bca2f163839d5310dfb0c265eeaad36c</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-27 18:02:57</sys_updated_on>
+    </sys_script_email>
+</record_update>

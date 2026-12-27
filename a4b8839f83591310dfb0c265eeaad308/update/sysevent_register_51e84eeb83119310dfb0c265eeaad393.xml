@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysevent_register">
+    <sysevent_register action="INSERT_OR_UPDATE">
+        <caller_access/>
+        <derived_priority>100</derived_priority>
+        <description/>
+        <event_name>x_2311738_group_0.group_changes.approval</event_name>
+        <fired_by>business rule</fired_by>
+        <preserve_null_parm1>false</preserve_null_parm1>
+        <priority>100</priority>
+        <queue/>
+        <suffix>group_changes.approval</suffix>
+        <sys_class_name>sysevent_register</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-27 19:39:35</sys_created_on>
+        <sys_id>51e84eeb83119310dfb0c265eeaad393</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_2311738_group_0.group_changes.approval</sys_name>
+        <sys_package display_value="Group Management" source="x_2311738_group_0">a4b8839f83591310dfb0c265eeaad308</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Group Management">a4b8839f83591310dfb0c265eeaad308</sys_scope>
+        <sys_update_name>sysevent_register_51e84eeb83119310dfb0c265eeaad393</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-27 19:39:35</sys_updated_on>
+        <table>x_2311738_group_0_group_changes</table>
+    </sysevent_register>
+</record_update>
