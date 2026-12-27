@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="catalog_ui_policy_action">
+    <catalog_ui_policy_action action="DELETE">
+        <catalog_item display_value="Create/Edit Groups">03ce8b5383d91310dfb0c265eeaad3dd</catalog_item>
+        <catalog_variable>IO:3e055f9f83d91310dfb0c265eeaad311</catalog_variable>
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field/>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <order>100</order>
+        <sys_class_name>catalog_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-27 07:17:01</sys_created_on>
+        <sys_id>731f1b53835d1310dfb0c265eeaad3ca</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>select_manager_for_the_new_group</sys_name>
+        <sys_package display_value="Group Management" source="x_2311738_group_0">a4b8839f83591310dfb0c265eeaad308</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Group Management">a4b8839f83591310dfb0c265eeaad308</sys_scope>
+        <sys_update_name>catalog_ui_policy_action_731f1b53835d1310dfb0c265eeaad3ca</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-27 07:17:01</sys_updated_on>
+        <table/>
+        <ui_policy display_value="actions when create new group is selected">283ddf5f831d1310dfb0c265eeaad31e</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <variable>select_manager_for_the_new_group</variable>
+        <variable_set/>
+        <visible>true</visible>
+    </catalog_ui_policy_action>
+    <sys_translated_text action="DELETE" query="documentkey=731f1b53835d1310dfb0c265eeaad3ca"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Group Management">a4b8839f83591310dfb0c265eeaad308</application>
+        <file_path/>
+        <instance_id>39f3ec80ebe45b5456eafddacad0cdb1</instance_id>
+        <instance_name>dev479433</instance_name>
+        <merge_base/>
+        <name>catalog_ui_policy_action_731f1b53835d1310dfb0c265eeaad3ca</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="catalog_ui_policy_action"><catalog_ui_policy_action action="INSERT_OR_UPDATE"><catalog_item display_value="Create/Edit Groups">03ce8b5383d91310dfb0c265eeaad3dd</catalog_item><catalog_variable>IO:3e055f9f83d91310dfb0c265eeaad311</catalog_variable><cleared>false</cleared><disabled>ignore</disabled><field/><field_message/><field_message_type>none</field_message_type><mandatory>true</mandatory><order>100</order><sys_class_name>catalog_ui_policy_action</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-27 07:17:01</sys_created_on><sys_id>731f1b53835d1310dfb0c265eeaad3ca</sys_id><sys_mod_count>0</sys_mod_count><sys_name>select_manager_for_the_new_group</sys_name><sys_package display_value="Group Management" source="x_2311738_group_0">a4b8839f83591310dfb0c265eeaad308</sys_package><sys_policy/><sys_scope display_value="Group Management">a4b8839f83591310dfb0c265eeaad308</sys_scope><sys_update_name>catalog_ui_policy_action_731f1b53835d1310dfb0c265eeaad3ca</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-27 07:17:01</sys_updated_on><table/><ui_policy display_value="actions when create new group is selected">283ddf5f831d1310dfb0c265eeaad31e</ui_policy><value/><value_action>ignore</value_action><variable>select_manager_for_the_new_group</variable><variable_set/><visible>true</visible></catalog_ui_policy_action><sys_translated_text action="delete_multiple" query="documentkey=731f1b53835d1310dfb0c265eeaad3ca"/></record_update>]]></payload>
+        <payload_hash>1254194001</payload_hash>
+        <record_name>select_manager_for_the_new_group</record_name>
+        <reverted_from/>
+        <source>993d8f9f83991310dfb0c265eeaad3d6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-27 07:17:01</sys_created_on>
+        <sys_id>f31f1b53835d1310dfb0c265eeaad3d0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a2b65c24450000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-27 07:17:01</sys_updated_on>
+        <type>Catalog UI Policy Action</type>
+        <update_guid>bf1f1b53035d13109967b16605961dce</update_guid>
+        <update_guid_history>bf1f1b53035d13109967b16605961dce:1254194001</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="select_manager_for_the_new_group">ed2d2f1f839d1310dfb0c265eeaad376</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-27 08:18:19</sys_created_on>
+        <sys_db_object display_value="" name="catalog_ui_policy_action">catalog_ui_policy_action</sys_db_object>
+        <sys_id>738cbf8343004cd780d839d327eeb211</sys_id>
+        <sys_metadata>731f1b53835d1310dfb0c265eeaad3ca</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>select_manager_for_the_new_group</sys_name>
+        <sys_package display_value="Group Management" source="x_2311738_group_0">a4b8839f83591310dfb0c265eeaad308</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Group Management">a4b8839f83591310dfb0c265eeaad308</sys_scope>
+        <sys_scope_delete display_value="">410baeca97ec49a381aef5795c579141</sys_scope_delete>
+        <sys_update_name>catalog_ui_policy_action_731f1b53835d1310dfb0c265eeaad3ca</sys_update_name>
+        <sys_update_version display_value="catalog_ui_policy_action_731f1b53835d1310dfb0c265eeaad3ca">f31f1b53835d1310dfb0c265eeaad3d0</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-27 08:18:19</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="b120df1783d91310dfb0c265eeaad32c" label="group changes" max_length="40" name="x_2311738_group_0_group_changes" type="collection">
+        <element label="Group" max_length="32" name="group" reference="sys_user_group" type="reference"/>
+        <element label="Group Manager" max_length="32" name="group_manager" reference="sys_user" type="reference"/>
+        <element label="Group Name" max_length="40" name="group_name" type="string"/>
+        <element label="Group Members" max_length="1024" name="group_members" reference="sys_user" type="glide_list"/>
+        <element label="Enter Description" max_length="150" name="enter_description" type="string"/>
+        <element label="New Manager" max_length="32" name="new_manager" reference="sys_user" type="reference"/>
+        <element choice="3" default="edit_group" label="Action type" max_length="255" name="action_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="create group" sequence="0" value="create_group"/>
+                <element inactive_on_update="false" label="edit group" sequence="1" value="edit_group"/>
+            </choice>
+        </element>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="requested by" max_length="32" name="requested_by" reference="sys_user" type="reference"/>
+        <element label="Changes Made" max_length="150" name="changes_made" type="string"/>
+        <index name="index">
+            <element name="group"/>
+        </index>
+        <index name="index2">
+            <element name="group_manager"/>
+        </index>
+        <index name="index3">
+            <element name="new_manager"/>
+        </index>
+        <index name="index4">
+            <element name="requested_by"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="question_choice">
+    <question_choice action="INSERT_OR_UPDATE">
+        <inactive>false</inactive>
+        <order>200</order>
+        <published_ref/>
+        <question display_value="select whether you want to create new group or make changes to existing group ">ca54975f83d91310dfb0c265eeaad39c</question>
+        <sys_class_name>question_choice</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-27 06:31:40</sys_created_on>
+        <sys_id>a3b4d39f83d91310dfb0c265eeaad399</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Edit Existing Group</sys_name>
+        <sys_package display_value="Group Management" source="x_2311738_group_0">a4b8839f83591310dfb0c265eeaad308</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Group Management">a4b8839f83591310dfb0c265eeaad308</sys_scope>
+        <sys_update_name>question_choice_a3b4d39f83d91310dfb0c265eeaad399</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-27 06:31:40</sys_updated_on>
+        <text>Edit Existing Group</text>
+        <value>edit_existing_group</value>
+    </question_choice>
+    <fx_price action="delete_multiple" query="id=a3b4d39f83d91310dfb0c265eeaad399"/>
+</record_update>

@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_2311738_group_0.GroupManagementUtils</api_name>
+        <caller_access>1</caller_access>
+        <client_callable>true</client_callable>
+        <description>This script helps accessing all server side data</description>
+        <mobile_callable>false</mobile_callable>
+        <name>GroupManagementUtils</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var GroupManagementUtils = Class.create();
+GroupManagementUtils.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+
+    getGroupUsers: function() {
+
+        var groupId = this.getParameter('sysparm_group_id');
+
+        if (!groupId) {
+            return '';
+        }
+
+        var userIds = [];
+
+        var gr = new GlideRecord('sys_user_grmember');
+        gr.addQuery('group', groupId);
+        gr.query();
+
+        while (gr.next()) {
+            userIds.push(gr.getValue('user'));
+        }
+
+        return userIds.join(',');
+    },
+
+    getGroupManager: function() {
+        var groupId = this.getParameter('sysparm_group_id');
+
+        if (!groupId) {
+            return '';
+        }
+
+        var gr = new GlideRecord('sys_user_group');
+
+        if (gr.get(groupId)) {
+            return gr.getValue('manager') || '';
+        }
+
+        return '';
+    },
+
+    type: 'GroupManagementUtils'
+});]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-27 08:14:12</sys_created_on>
+        <sys_id>ad5b2b5b839d1310dfb0c265eeaad3da</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>GroupManagementUtils</sys_name>
+        <sys_package display_value="Group Management" source="x_2311738_group_0">a4b8839f83591310dfb0c265eeaad308</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Group Management">a4b8839f83591310dfb0c265eeaad308</sys_scope>
+        <sys_update_name>sys_script_include_ad5b2b5b839d1310dfb0c265eeaad3da</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-27 08:14:12</sys_updated_on>
+    </sys_script_include>
+</record_update>
